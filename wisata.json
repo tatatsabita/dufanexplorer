@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "nama": "Hysteria",
+    "deskripsi": "Wahana menara jatuh setinggi 60 meter dengan kecepatan luar biasa.",
+    "harga": 50000,
+    "gambar": "images/hysteria.jpg"
+  },
+  {
+    "id": 2,
+    "nama": "Halilintar",
+    "deskripsi": "Roller coaster berkelok dengan kecepatan tinggi yang memacu adrenalin.",
+    "harga": 45000,
+    "gambar": "images/halilintar.jpg"
+  },
+  {
+    "id": 3,
+    "nama": "Kora-Kora",
+    "deskripsi": "Ayunan raksasa yang mengayun hingga 90 derajat ke atas.",
+    "harga": 40000,
+    "gambar": "images/kora - kora.jpg"
+  },
+  {
+    "id": 4,
+    "nama": "Pontang-Panting",
+    "deskripsi": "Wahana putar yang berputar sambil bergoyang ke kiri dan kanan.",
+    "harga": 35000,
+    "gambar": "images/Pontang Panting.jpg"
+  },
+  {
+    "id": 5,
+    "nama": "Ombang-Ombang",
+    "deskripsi": "Wahana perahu yang berayun perlahan, cocok untuk bersantai.",
+    "harga": 30000,
+    "gambar": "images/dufan (1).jpg"
+  },
+  {
+    "id": 6,
+    "nama": "Rajawali",
+    "deskripsi": "Wahana terbang melayang dengan pemandangan indah dari ketinggian.",
+    "harga": 45000,
+    "gambar": "images/722405596472363993.jpg"
+  },
+  {
+    "id": 7,
+    "nama": "Baling-Baling",
+    "deskripsi": "Wahana berputar dengan kecepatan tinggi, menguji nyali kamu.",
+    "harga": 40000,
+    "gambar": "images/baling-baling.jpg"
+  },
+  {
+    "id": 8,
+    "nama": "Turbo Drop",
+    "deskripsi": "Wahana menara yang mengangkat kamu perlahan lalu menjatuhkan secara tiba-tiba.",
+    "harga": 50000,
+    "gambar": "images/turbo drop.jpg"
+  },
+  {
+    "id": 9,
+    "nama": "Kicir-Kicir",
+    "deskripsi": "Wahana cangkir berputar yang bisa kamu kendalikan kecepatannya.",
+    "harga": 30000,
+    "gambar": "images/kicir kicir.jpg"
+  },
+  {
+    "id": 10,
+    "nama": "Alap-Alap",
+    "deskripsi": "Wahana sepeda gantung yang melintasi area Dufan dari ketinggian.",
+    "harga": 35000,
+    "gambar": "images/alap alap.jpg"
+  },
+  {
+    "id": 11,
+    "nama": "Arung Jeram",
+    "deskripsi": "Menyusuri jeram simulasi dengan perahu karet yang seru.",
+    "harga": 40000,
+    "gambar": "images/arung jeram 🤍🤍.jpg"
+  },
+  {
+    "id": 13,
+    "nama": "Istana Boneka",
+    "deskripsi": "Wahana boat ride santai melewati boneka-boneka lucu dari berbagai negara.",
+    "harga": 25000,
+    "gambar": "images/Dunia Fantasi, Indonesia.jpg"
+  },
+  {
+    "id": 14,
+    "nama": "Poci-Poci",
+    "deskripsi": "Wahana naik teko ajaib yang berputar, cocok untuk anak-anak.",
+    "harga": 25000,
+    "gambar": "images/Poci poci dufan.jpg"
+  },
+  {
+    "id": 16,
+    "nama": "Bom-Bom Car",
+    "deskripsi": "Adu ketangkasan mengemudi mobil listrik di arena khusus.",
+    "harga": 30000,
+    "gambar": "images/Bombom car🚙.jpg"
+  },
+  {
+    "id": 17,
+    "nama": "Komidi Putar",
+    "deskripsi": "Wahana klasik menaiki kuda-kuda kayu yang berputar.",
+    "harga": 25000,
+    "gambar": "images/komedi putar.jpg"
+  }
+]

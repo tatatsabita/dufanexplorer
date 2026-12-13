@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dufan Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                Dufan<span>Explorer.</span>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#wahana">Wahana</a></li>
+                <li><a href="#fasilitas">Fasilitas</a></li>
+                <li><a href="#informasi">Informasi</a></li>
+                <li><a href="#tiket">Pesan Tiket</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="subtitle">WELCOME TO DUFAN</p>
+
+                <h1>
+                    Petualangan Seru
+                    Dimulai Di Sini!
+                </h1>
+
+                <p class="description">
+                    Nikmati pengalaman liburan yang menyenangkan
+                    bersama keluarga dan teman di Dunia Fantasi.
+                </p>
+
+                <a href="#tiket" class="btn-primary">
+                    Pesan Tiket Sekarang
+                </a>
+            </div>
+        </section>
+
+        <!-- TENTANG DUFAN -->
+        <section id="tentang" class="about">
+            <div class="about-overlay">
+                <p class="subtitle">ABOUT DUFAN</p>
+
+                <h2>Kenali Dunia Fantasi</h2>
+
+                <p>
+                    Dunia Fantasi atau Dufan merupakan salah satu
+                    destinasi wisata hiburan yang berada di kawasan
+                    Taman Impian Jaya Ancol, Jakarta.
+                </p>
+
+                <p>
+                    Dufan menawarkan berbagai pengalaman rekreasi
+                    melalui wahana permainan dan hiburan yang
+                    dapat dinikmati oleh pengunjung.
+                </p>
+
+                <p class="about-highlight">
+                    Jadikan waktu liburanmu lebih berkesan
+                    dengan menjelajahi berbagai keseruan
+                    di Dunia Fantasi!
+                </p>
+            </div>
+        </section>
+
+               <!-- SECTION WAHANA DUFAN -->
+        <section id="wahana" class="wahana">
+
+            <div class="section-heading">
+                <p class="subtitle">EXPLORE THE RIDES</p>
+
+                <h2>Wahana Dufan</h2>
+
+                <p>
+                    Temukan berbagai wahana menarik dan
+                    lihat informasi lengkapnya di sini!
+                </p>
+            </div>
+
+            <!-- TEMPAT HASIL AJAX DAN JSON -->
+            <div id="hasilWahana" class="wahana-container">
+                <p>Memuat data wahana...</p>
+            </div>
+
+        </section>
+
+        <!-- SECTION FASILITAS -->
+        <section id="fasilitas" class="fasilitas">
+
+            <div class="section-heading">
+                <p class="subtitle">OUR FACILITIES</p>
+
+                <h2>Fasilitas Pengunjung</h2>
+
+                <p>
+                    Berbagai fasilitas untuk membuat
+                    pengalaman liburanmu lebih nyaman.
+                </p>
+            </div>
+
+            <div class="fasilitas-container">
+
+                <article class="fasilitas-card">
+                    <div class="fasilitas-icon">🍽️</div>
+                    <h3>Area Kuliner</h3>
+                    <p>
+                        Tempat untuk menikmati makanan
+                        dan minuman selama berwisata.
+                    </p>
+                </article>
+
+                <article class="fasilitas-card">
+                    <div class="fasilitas-icon">🚻</div>
+                    <h3>Toilet</h3>
+                    <p>
+                        Fasilitas toilet untuk kebutuhan
+                        dan kenyamanan pengunjung.
+                    </p>
+                </article>
+
+                <article class="fasilitas-card">
+                    <div class="fasilitas-icon">🕌</div>
+                    <h3>Tempat Ibadah</h3>
+                    <p>
+                        Area untuk pengunjung
+                        menjalankan ibadah.
+                    </p>
+                </article>
+
+                <article class="fasilitas-card">
+                    <div class="fasilitas-icon">🛍️</div>
+                    <h3>Toko Souvenir</h3>
+                    <p>
+                        Tempat membeli berbagai
+                        cendera mata.
+                    </p>
+                </article>
+
+                <article class="fasilitas-card">
+                    <div class="fasilitas-icon">🅿️</div>
+                    <h3>Area Parkir</h3>
+                    <p>
+                        Area parkir untuk kendaraan
+                        pengunjung.
+                    </p>
+                </article>
+
+                <article class="fasilitas-card">
+                    <div class="fasilitas-icon">🩺</div>
+                    <h3>Pusat Kesehatan</h3>
+                    <p>
+                        Layanan bantuan kesehatan
+                        bagi pengunjung.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- INFORMASI WISATA -->
+        <section id="informasi" class="informasi">
+
+            <div class="section-heading">
+                <p class="subtitle">PLAN YOUR VISIT</p>
+
+                <h2>Informasi Wisata</h2>
+
+                <p>
+                    Informasi penting sebelum memulai
+                    petualanganmu di Dunia Fantasi.
+                </p>
+            </div>
+
+            <div class="informasi-container">
+
+                <article class="info-card">
+                    <div class="info-icon">🎟️</div>
+                    <h3>Harga Tiket</h3>
+
+                    <p>
+                        Harga tiket dapat berbeda berdasarkan
+                        tanggal kunjungan, kategori, dan promo.
+                    </p>
+
+                    <a href="https://www.ancol.com/"
+                       target="_blank"
+                       rel="noopener">
+                        Cek Tiket Resmi
+                    </a>
+                </article>
+
+                <article class="info-card">
+                    <div class="info-icon">📍</div>
+                    <h3>Alamat</h3>
+
+                    <p>
+                        Jl. Lodan Timur No. 7,
+                        Ancol, Pademangan,
+                        Jakarta Utara.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <div class="info-icon">🕒</div>
+                    <h3>Jam Operasional</h3>
+
+                    <p>
+                        Senin–Jumat:<br>
+                        10.00–18.00 WIB
+                    </p>
+
+                    <p>
+                        Sabtu–Minggu:<br>
+                        10.00–20.00 WIB
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SECTION PEMESANAN TIKET -->
+        <section id="tiket" class="tiket">
+
+            <div class="section-heading">
+                <p class="subtitle">BOOK YOUR TICKET</p>
+
+                <h2>Pesan Tiket Dufan</h2>
+
+                <p>
+                    Rencanakan liburanmu sekarang
+                    dan nikmati keseruan bersama orang tersayang!
+                </p>
+            </div>
+
+            <div class="form-container">
+
+                <form id="formTiket">
+
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input
+                            type="text"
+                            id="nama"
+                            placeholder="Masukkan nama lengkap"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Masukkan email"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telepon">Nomor HP</label>
+                        <input
+                            type="tel"
+                            id="telepon"
+                            placeholder="Contoh: 081234567890"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tanggal">Tanggal Kunjungan</label>
+                        <input
+                            type="date"
+                            id="tanggal"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="jumlah">Jumlah Tiket</label>
+                        <input
+                            type="number"
+                            id="jumlah"
+                            min="1"
+                            max="10"
+                            value="1"
+                            required>
+                    </div>
+
+                    <button type="submit" class="btn-primary">
+                        Pesan Tiket Sekarang
+                    </button>
+                    
+                    <div id="pesanNotifikasi"></div>
+
+                </form>
+
+                <!-- DAFTAR PEMESANAN -->
+                <div class="daftar-pemesanan">
+
+                    <h2>Daftar Pemesanan Tiket</h2>
+
+                    <button type="button" id="toggleTiket">
+                        Sembunyikan Daftar
+                    </button>
+
+                    <div id="daftarTiket">
+                        <p>Belum ada pemesanan tiket.</p>
+                    </div>
+
+                </div>
+
+                <div id="pesanNotifikasi"></div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>
+            &copy; 2026 Dufan Explorer.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Dibuat untuk memberikan informasi
+            wisata Dunia Fantasi.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

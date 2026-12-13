@@ -1,0 +1,794 @@
+
+/* RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* PENGATURAN BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #FAF8FF;
+    color: #353047;
+    line-height: 1.6;
+    padding-top: 75px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #DCD0F2;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    box-shadow: 0 3px 12px rgba(80, 50, 130, 0.10);
+}
+
+/* LOGO */
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #8064C8;
+}
+
+.logo span {
+    color: #8064C8;
+}
+
+/* MENU NAVIGASI */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #353047;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #8064C8;
+}
+
+/* HERO SECTION */
+.hero {
+    width: 100%;
+    min-height: calc(100vh - 100px);
+    background-image:
+        linear-gradient(
+            rgba(25, 15, 50, 0.35),
+            rgba(25, 15, 50, 0.45)
+        ),
+        url("images/dufan.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    margin: 0;
+    border-radius: 0;
+}
+
+/* TULISAN DI ATAS GAMBAR */
+.hero-content {
+    max-width: 650px;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+/* TOMBOL PESAN TIKET */
+.btn-primary {
+    display: inline-block;
+    background-color: #8064C8;
+    color: #FFFFFF;
+    padding: 14px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #6346A8;
+    transform: translateY(-3px);
+}
+
+/* ABOUT DUFAN */
+.about {
+    min-height: 550px;
+    padding: 90px 8%;
+    background-image:
+        linear-gradient(
+            rgba(35, 20, 65, 0.65),
+            rgba(55, 35, 90, 0.70)
+        ),
+        url("images/abaout\ dufan.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.about-overlay {
+    max-width: 800px;
+    color: white;
+}
+
+.about .subtitle {
+    color: #E4D5FF;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.about h2 {
+    font-size: 42px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.about-overlay p {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+    color: #F5F0FF;
+}
+
+.about-overlay .about-highlight {
+    color: #E4D5FF;
+    font-weight: bold;
+}
+
+/* SECTION WAHANA */
+.wahana {
+    padding: 90px 8%;
+    background-color: #FAF8FF;
+}
+
+/* JUDUL SECTION */
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.section-heading .subtitle {
+    color: #8064C8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    color: #49366F;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: #777083;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* GRID KARTU WAHANA */
+.wahana-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* KARTU WAHANA */
+.wahana-card {
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(80, 50, 130, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wahana-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(80, 50, 130, 0.18);
+}
+
+/* FOTO WAHANA */
+.wahana-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* INFORMASI WAHANA */
+.wahana-info {
+    padding: 22px;
+}
+
+.wahana-info h3 {
+    color: #49366F;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.wahana-info p {
+    color: #777083;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 900px) {
+    .wahana-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* SECTION FASILITAS */
+.fasilitas {
+    padding: 90px 8%;
+    background: linear-gradient(
+        135deg,
+        #EDE5FA,
+        #FAF8FF
+    );
+}
+
+/* GRID FASILITAS */
+.fasilitas-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* KARTU FASILITAS */
+.fasilitas-card {
+    background-color: #FFFFFF;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #E8DDF8;
+    box-shadow: 0 8px 22px rgba(80, 50, 130, 0.08);
+    transition: all 0.3s ease;
+}
+
+.fasilitas-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 28px rgba(80, 50, 130, 0.16);
+}
+
+/* IKON FASILITAS */
+.fasilitas-icon {
+    width: 75px;
+    height: 75px;
+    background-color: #F0E9FC;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    margin: 0 auto 20px;
+}
+
+/* JUDUL KARTU */
+.fasilitas-card h3 {
+    color: #49366F;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* DESKRIPSI */
+.fasilitas-card p {
+    color: #777083;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 900px) {
+    .fasilitas-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* SECTION PEMESANAN TIKET */
+.tiket {
+    padding: 90px 8%;
+    background: linear-gradient(
+        135deg,
+        #FAF8FF,
+        #EDE5FA
+    );
+}
+
+/* KARTU FORM */
+.form-container {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px;
+    background: #FFFFFF;
+    border-radius: 25px;
+    box-shadow: 0 12px 35px rgba(80, 50, 130, 0.12);
+    border: 1px solid #E8DDF8;
+}
+
+/* JARAK SETIAP INPUT */
+.form-group {
+    margin-bottom: 22px;
+}
+
+/* LABEL */
+.form-group label {
+    display: block;
+    color: #49366F;
+    font-weight: 600;
+    margin-bottom: 9px;
+    font-size: 15px;
+}
+
+/* INPUT */
+.form-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #DCD0F2;
+    border-radius: 12px;
+    background: #FCFAFF;
+    color: #353047;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #8064C8;
+    box-shadow: 0 0 0 3px rgba(128, 100, 200, 0.12);
+    background: #FFFFFF;
+}
+
+/* TOMBOL PESAN */
+.btn-primary {
+    display: inline-block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(
+        135deg,
+        #8064C8,
+        #A58ADE
+    );
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(
+        135deg,
+        #6D50B3,
+        #9272D1
+    );
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(128, 100, 200, 0.25);
+}
+
+/* NOTIFIKASI */
+#pesanNotifikasi {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: 600;
+    color: #8064C8;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #49366F;
+    color: #F5F0FF;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.footer p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer p:first-child {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* INFORMASI WISATA */
+.informasi {
+    padding: 90px 8%;
+    background-color: #FFFFFF;
+}
+
+.informasi-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.info-card {
+    background: #FAF8FF;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #E8DDF8;
+    box-shadow: 0 8px 22px rgba(80, 50, 130, 0.08);
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(80, 50, 130, 0.15);
+}
+
+.info-icon {
+    font-size: 40px;
+    margin-bottom: 18px;
+}
+
+.info-card h3 {
+    color: #49366F;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    color: #777083;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.info-card a {
+    display: inline-block;
+    color: #8064C8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.info-card a:hover {
+    color: #49366F;
+    text-decoration: underline;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 900px) {
+    .informasi-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* DAFTAR PEMESANAN TIKET */
+.daftar-pemesanan {
+    max-width: 700px;
+    margin: 40px auto 0;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(80, 50, 120, 0.12);
+}
+
+.daftar-pemesanan h2 {
+    text-align: center;
+    color: #49366F;
+    margin-bottom: 25px;
+}
+
+#daftarTiket {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#daftarTiket > div {
+    background: #F3EEFC;
+    border: 1px solid #DCD0F2;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+#daftarTiket p {
+    color: #49366F;
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+#daftarTiket hr {
+    border: none;
+    border-top: 1px solid #DCD0F2;
+    margin-top: 15px;
+}
+
+#daftarTiket > p {
+    text-align: center;
+    color: #888;
+    padding: 15px;
+}
+
+/* TOMBOL HAPUS PESANAN */
+.btn-hapus {
+    display: inline-block;
+    background-color: #E57391;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: all 0.3s ease;
+}
+
+.btn-hapus:hover {
+    background-color: #C94F72;
+    transform: translateY(-2px);
+}
+
+/* TOMBOL TOGGLE JQUERY */
+#toggleTiket {
+    display: block;
+    margin: 0 auto 20px;
+    padding: 10px 20px;
+    background: #8064C8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#toggleTiket:hover {
+    background: #6346A8;
+}
+
+/* ===================================
+   RESPONSIVE TABLET DAN HP
+=================================== */
+
+/* TABLET */
+@media (max-width: 900px) {
+    .wahana-container,
+    .fasilitas-container,
+    .informasi-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* HP */
+@media (max-width: 600px) {
+
+    /* BODY */
+    body {
+        padding-top: 100px;
+    }
+
+    /* NAVBAR MOBILE */
+    .navbar {
+        flex-direction: column;
+        gap: 5px;
+        padding: 8px 3%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px 13px;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+    }
+
+    /* HERO */
+    .hero {
+        min-height: 450px;
+        padding: 45px 6%;
+        background-position: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    /* ABOUT */
+    .about {
+        min-height: 450px;
+        padding: 65px 6%;
+    }
+
+    .about h2 {
+        font-size: 28px;
+    }
+
+    .about-overlay p {
+        font-size: 13px;
+    }
+
+    /* JUDUL SECTION */
+    .section-heading {
+        margin-bottom: 25px;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .section-heading p {
+        font-size: 12px;
+    }
+
+    .section-heading .subtitle {
+        font-size: 11px;
+    }
+
+    /* WAHANA: 3 KOLOM */
+    .wahana {
+        padding: 55px 3%;
+    }
+
+    .wahana-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .wahana-card {
+        border-radius: 10px;
+    }
+
+    .wahana-card img {
+        height: 85px;
+    }
+
+    .wahana-info {
+        padding: 7px;
+    }
+
+    .wahana-info h3 {
+        font-size: 11px;
+        margin-bottom: 5px;
+    }
+
+    .wahana-info p {
+        font-size: 9px;
+        line-height: 1.4;
+    }
+
+    /* FASILITAS: 3 KOLOM */
+    .fasilitas {
+        padding: 55px 3%;
+    }
+
+    .fasilitas-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .fasilitas-card {
+        padding: 12px 5px;
+        border-radius: 12px;
+    }
+
+    .fasilitas-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 20px;
+        border-radius: 10px;
+        margin-bottom: 8px;
+    }
+
+    .fasilitas-card h3 {
+        font-size: 11px;
+        margin-bottom: 5px;
+    }
+
+    .fasilitas-card p {
+        font-size: 9px;
+        line-height: 1.4;
+    }
+
+    /* INFORMASI: 3 KOLOM */
+    .informasi {
+        padding: 55px 3%;
+    }
+
+    .informasi-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .info-card {
+        padding: 12px 5px;
+        border-radius: 12px;
+    }
+
+    .info-icon {
+        font-size: 23px;
+        margin-bottom: 8px;
+    }
+
+    .info-card h3 {
+        font-size: 11px;
+        margin-bottom: 5px;
+    }
+
+    .info-card p {
+        font-size: 9px;
+        line-height: 1.4;
+        margin-bottom: 8px;
+    }
+
+    .info-card a {
+        font-size: 9px;
+    }
+
+    /* TIKET */
+    .tiket {
+        padding: 55px 5%;
+    }
+
+    .form-container {
+        padding: 20px 15px;
+        border-radius: 18px;
+    }
+
+    .form-group label {
+        font-size: 13px;
+    }
+
+    .form-group input {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    /* DAFTAR PESANAN */
+    .daftar-pemesanan {
+        padding: 18px;
+        margin: 25px 10px 0;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding: 25px 15px;
+    }
+
+    .footer p {
+        font-size: 12px;
+    }
+}
