@@ -89,10 +89,10 @@ dufan-explorer/
 ![Halaman Fasilitas](screenshots/fasilitas.png)
 
 ### 5. Halaman Informasi Wisata
-![Informasi Wisata](screenshots/infowisata.png.png)
+![Informasi Wisata](screenshots/infowisata.png)
 
 ### 6. Halaman Pemesanan Tiket
-![Pemesanan Tiket](screenshots/pesantiket.png.png)
+![Pemesanan Tiket](screenshots/pesantiket.png)
 
 ## Video Tutorial
 
