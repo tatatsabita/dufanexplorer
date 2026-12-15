@@ -1,47 +1,106 @@
+# Dufan Explorer – Website Informasi Wisata Dunia Fantasi
 
-# Dufan Explorer
+## Identitas Mahasiswa
 
-Website Informasi Wisata Dunia Fantasi (Dufan).
+- **Nama:** Tsabita Qolbik Dorowidyo
+- **NIM:** 241091700212
+- **Nomor Absensi:** 25
+- **Tema Proyek:** Paket G – Website Informasi Wisata Daerah
+- **Mata Kuliah:** Pemrograman Web 1
 
-## Deskripsi
-Dufan Explorer merupakan website informasi wisata yang dibuat untuk memberikan informasi mengenai Dunia Fantasi (Dufan), mulai dari wahana, fasilitas, informasi wisata, hingga pemesanan tiket.
+## Deskripsi Proyek
 
-## Fitur Website
-- Halaman utama dan navigasi.
-- Informasi tentang Dufan.
-- Daftar wahana menggunakan AJAX dan JSON.
-- Informasi fasilitas wisata.
-- Informasi harga tiket dan lokasi.
-- Form pemesanan tiket.
-- Validasi form.
-- Penyimpanan data pemesanan menggunakan localStorage.
-- Menampilkan dan menghapus data pemesanan.
-- Tampilan responsif.
+Dufan Explorer merupakan website informasi wisata yang dibuat untuk memperkenalkan Dunia Fantasi (Dufan), salah satu destinasi wisata hiburan yang berada di kawasan Taman Impian Jaya Ancol, Jakarta.
+
+Website ini menyediakan informasi mengenai Dufan, berbagai wahana permainan, fasilitas pengunjung, informasi wisata, serta formulir pemesanan tiket.
+
+## Tujuan Pengembangan
+
+Tujuan pengembangan website Dufan Explorer adalah menyediakan media informasi wisata yang mudah diakses oleh pengunjung serta memberikan gambaran mengenai wahana, fasilitas, dan informasi kunjungan ke Dunia Fantasi.
+
+Selain itu, proyek ini dibuat sebagai penerapan materi Pemrograman Web 1 menggunakan HTML5, CSS3, JavaScript, jQuery, dan AJAX.
+
+## Fitur Utama Website
+
+1. **Halaman Beranda** – Menampilkan halaman pembuka dan pengenalan website Dufan Explorer.
+2. **Tentang Dufan** – Menyajikan informasi singkat mengenai Dunia Fantasi.
+3. **Informasi Wahana** – Menampilkan daftar wahana, gambar, deskripsi, dan harga melalui data JSON menggunakan AJAX.
+4. **Fasilitas Pengunjung** – Menampilkan fasilitas yang tersedia bagi pengunjung.
+5. **Informasi Wisata** – Menampilkan informasi harga tiket, alamat, dan jam operasional.
+6. **Pemesanan Tiket** – Menyediakan formulir pemesanan tiket dengan kolom nama, email, nomor HP, tanggal kunjungan, dan jumlah tiket.
+7. **Validasi Formulir** – Memastikan data wajib diisi dan format email sesuai.
+8. **Notifikasi Pemesanan** – Menampilkan pemberitahuan ketika pemesanan berhasil.
+9. **Pengelolaan Data Pemesanan** – Menyimpan data pemesanan menggunakan Local Storage serta menyediakan fitur menampilkan dan menghapus pesanan.
+10. **Navigasi Website** – Memudahkan pengguna berpindah ke setiap bagian halaman.
 
 ## Teknologi yang Digunakan
-- HTML
-- CSS
-- JavaScript
-- jQuery
-- AJAX
-- JSON
-- localStorage
 
-## Struktur Folder
+- **HTML5:** Membuat struktur dan elemen halaman website.
+- **CSS3:** Mengatur tampilan, warna, tata letak, dan responsivitas website.
+- **JavaScript:** Mengatur validasi formulir, pengolahan data, DOM, event handling, dan Local Storage.
+- **jQuery:** Membantu pemilihan elemen, manipulasi konten, dan efek tampilan.
+- **AJAX:** Mengambil data wahana dari file JSON tanpa memuat ulang seluruh halaman.
+- **JSON:** Menyimpan data informasi wahana yang ditampilkan pada website.
+
+## Struktur Folder Proyek
+
 ```text
 dufan-explorer/
+│
 ├── index.html
 ├── style.css
 ├── script.js
 ├── wisata.json
+├── README.md
+│
 └── images/
+    ├── gambar-beranda
+    ├── gambar-tentang-dufan
+    └── gambar-wahana
 ```
 
 ## Cara Menjalankan Website
-1. Download atau clone repository ini.
-2. Buka folder proyek menggunakan Visual Studio Code.
-3. Jalankan file index.html menggunakan Live Server.
-4. Website Dufan Explorer siap digunakan.
 
-## Tujuan
-Proyek ini dibuat untuk memenuhi tugas Ujian Akhir Semester mata kuliah Pemrograman Web 1.
+1. Download atau clone repository Dufan Explorer.
+2. Buka folder proyek menggunakan Visual Studio Code.
+3. Pastikan seluruh file HTML, CSS, JavaScript, JSON, dan folder gambar tersedia.
+4. Jalankan file `index.html` menggunakan ekstensi Live Server.
+5. Website akan terbuka melalui browser.
+
+## Link Website
+
+- **Repository GitHub:** https://github.com/tatatsabita/dufanexplorer
+- **Website:** https://tatatsabita.github.io/dufanexplorer/
+
+## Dokumentasi Tampilan Website
+
+## Dokumentasi Tampilan Website
+
+### 1. Halaman Beranda
+![Halaman Beranda](screenshots/beranda.png.png)
+
+### 2. Halaman Tentang Dufan
+![Halaman Tentang Dufan](screenshots/tentang.png)
+
+### 3. Halaman Wahana
+![Halaman Wahana](screenshots/wahana.png)
+
+### 4. Halaman Fasilitas Pengunjung
+![Halaman Fasilitas](screenshots/fasilitas.png)
+
+### 5. Halaman Informasi Wisata
+![Informasi Wisata](screenshots/infowisata.png.png)
+
+### 6. Halaman Pemesanan Tiket
+![Pemesanan Tiket](screenshots/pesantiket.png.png)
+
+## Video Tutorial
+
+Video tutorial berisi penjelasan mengenai tujuan pengembangan website, struktur kode, teknologi yang digunakan, serta demonstrasi fitur-fitur Dufan Explorer.
+
+**Link Video Tutorial:** Akan ditambahkan setelah video selesai dibuat.
+
+---
+
+**Dibuat oleh:** Tsabita Qolbik Dorowidyo  
+**Proyek UAS Pemrograman Web 1 – Paket G**
