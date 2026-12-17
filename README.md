@@ -77,7 +77,7 @@ dufan-explorer/
 ## Dokumentasi Tampilan Website
 
 ### 1. Halaman Beranda
-![Halaman Beranda](screenshots/beranda.png.png)
+![Halaman Beranda](screenshots/beranda.png)
 
 ### 2. Halaman Tentang Dufan
 ![Halaman Tentang Dufan](screenshots/tentang.png)
