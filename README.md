@@ -4,6 +4,7 @@
 
 - **Nama:** Tsabita Qolbik Dorowidyo
 - **NIM:** 241091700212
+- **Kelas** 05SISE002
 - **Nomor Absensi:** 25
 - **Tema Proyek:** Paket G – Website Informasi Wisata Daerah
 - **Mata Kuliah:** Pemrograman Web 1
