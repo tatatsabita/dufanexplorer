@@ -54,10 +54,18 @@ dufan-explorer/
 ├── wisata.json
 ├── README.md
 │
-└── images/
-    ├── gambar-beranda
-    ├── gambar-tentang-dufan
-    └── gambar-wahana
+├── images/
+│   ├── gambar-beranda
+│   ├── gambar-tentang-dufan
+│   └── gambar-wahana
+│
+└── screenshots/
+    ├── beranda.png
+    ├── tentang.png
+    ├── wahana.png
+    ├── fasilitas.png
+    ├── infowisata.png
+    └── pesantiket.png
 ```
 
 ## Cara Menjalankan Website
