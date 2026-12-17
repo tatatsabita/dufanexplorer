@@ -99,7 +99,7 @@ dufan-explorer/
 Video tutorial berisi penjelasan mengenai tujuan pengembangan website, struktur kode, teknologi yang digunakan, serta demonstrasi fitur-fitur Dufan Explorer.
 
 **Link Video Tutorial:** 
-!(https://youtu.be/hd7F5BEgZIQ).
+(https://youtu.be/hd7F5BEgZIQ).
 ---
 
 **Dibuat oleh:** Tsabita Qolbik Dorowidyo  
